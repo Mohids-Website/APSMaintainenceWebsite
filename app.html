@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>App — APS Facility Care</title><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css"></head>
+<body data-active="app">
+<script src="js/data.js"></script><script src="js/app.js"></script><script>
+const u=requireLogin(); if(u){initShell();
+$("#pageContent").innerHTML=`
+<div class="page-title"><div><p class="eyebrow">APS FACILITY CARE APP</p><h1>App</h1><p class="muted">A dedicated mobile experience for APS campus operations is being prepared.</p></div></div>
+<section class="app-coming card">
+ <div class="app-glow"></div><div class="app-copy"><span class="tag">COMING SOON</span><h2>APS Facility Care — Mobile</h2><p>Use the upcoming mobile app to report issues, follow request status, receive notifications and stay connected with your assigned house or maintenance team.</p>
+ <div class="app-platforms"><span> iOS</span><span>▣ APK / Android</span></div><button class="btn gold" type="button" onclick="toast('iOS and APK releases are coming soon.')">Notify me when available</button></div>
+ <div class="phone-preview"><div class="phone-screen"><b>APS</b><span>Facility Care</span><strong>Coming Soon</strong><small>iOS + APK</small></div></div>
+</section>
+<section class="section grid-3">
+ <div class="card"><h3>iOS</h3><p class="muted">Native iPhone/iPad release planned.</p><span class="status pending">Coming Soon</span></div>
+ <div class="card"><h3>APK</h3><p class="muted">Android APK release planned.</p><span class="status pending">Coming Soon</span></div>
+ <div class="card"><h3>Web App</h3><p class="muted">The current browser version remains available.</p><span class="status completed">Available Now</span></div>
+</section>`;}
+</script></body></html>
